@@ -1,0 +1,6 @@
+{
+  "name": "Meeting AI — Assistente Inteligente de Reuniões",
+  "description": "Assistente inteligente de reuniões para organização de pautas, registros de transcrição, atas, planos de ação e agenda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
